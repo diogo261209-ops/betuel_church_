@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retângulos Centralizados</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Retângulos topo e intermediário */
+    .retangulo1, .retanguloIntermediario {
+        width: 500px;
+        height: 50px;
+        border-radius: 10px;
+        margin: 20px auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    .retangulo1 {
+        background-color: #bebebe;
+        color: #000000;
+        font-size: 20px;
+    }
+
+    /* Links dentro do retangulo1 */
+    .retangulo1 a {
+        color: #000000;           /* cor preta */
+        text-decoration: none;     /* remove sublinhado */
+        margin: 0 5px;             /* espaço entre links */
+    }
+
+    .retangulo1 a:hover {
+        color: #000000;           /* não muda cor ao passar o mouse */
+        text-decoration: none;     /* sem sublinhado ao passar o mouse */
+        cursor: pointer;           /* mantém a mãozinha */
+    }
+
+    .retanguloIntermediario {
+        background-color: #b30000;
+        color: #ffffff;
+        font-size: 22px;
+    }
+
+    /* Container para os retângulos grandes */
+    .container-retangulos {
+        display: flex;
+        justify-content: center; /* centraliza horizontalmente */
+        gap: 30px; /* espaço entre os retângulos */
+        margin-top: 20px;
+        flex-wrap: wrap; /* permite quebrar linha se a tela for pequena */
+    }
+
+    /* Retângulos grandes */
+    .retangulo2, .retangulo3 {
+        border-radius: 10px;
+        background-color: #bebebe;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        color: #000000;
+        font-size: 25px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    .retangulo2 {
+        width: 300px;
+        height: 500px;
+    }
+
+    .retangulo3 {
+        width: 500px;
+        height: 420px;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="retangulo1">
+<a href="inicio.html">Início |</a>
+<a href="sobre.html">Sobre |</a>
+<a href="eventos.html">Eventos |</a>
+<a href="projetos.html">Projetos |</a>
+<a href="comoservir.html">Como servir?</a>
+</div>
+
+<div class="retanguloIntermediario">
+    Bem-vindo à Igreja! - Início
+</div>
+
+<!-- Container para centralizar retângulos grandes -->
+<div class="container-retangulos">
+    <div class="retangulo2">
+        Próximo Culto
+    </div>
+    <div class="retangulo3">
+        Foto Igreja
+    </div>
+</div>
+
+</body>
+</html>
